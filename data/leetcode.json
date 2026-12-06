@@ -1,30 +1,30 @@
 {
   "username": "ansif01",
-  "generated_at": "2026-12-05T15:33:10Z",
+  "generated_at": "2026-12-06T15:36:25Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-12"
   },
-  "streak": 176,
-  "total_active_days_profile": 185,
-  "active_days_1yr": 185,
-  "total_submissions_1yr": 589,
+  "streak": 177,
+  "total_active_days_profile": 186,
+  "active_days_1yr": 186,
+  "total_submissions_1yr": 590,
   "best_day_1yr": {
     "date": "2026-06-18",
     "count": 22
   },
   "problems_solved": {
     "All": {
-      "count": 300,
-      "submissions": 429
+      "count": 301,
+      "submissions": 430
     },
     "Easy": {
       "count": 91,
       "submissions": 146
     },
     "Medium": {
-      "count": 155,
-      "submissions": 221
+      "count": 156,
+      "submissions": 222
     },
     "Hard": {
       "count": 54,
@@ -32,41 +32,6 @@
     }
   },
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1884,6 +1849,41 @@
     },
     {
       "date": "2026-12-05",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-07",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-08",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-09",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-10",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-11",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-12",
       "count": 0,
       "level": 0
     }
