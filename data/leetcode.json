@@ -1,9 +1,9 @@
 {
   "username": "ansif01",
-  "generated_at": "2026-12-26T12:55:54Z",
+  "generated_at": "2026-12-27T13:07:39Z",
   "range": {
-    "start": "2025-12-21",
-    "end": "2026-12-26"
+    "start": "2025-12-28",
+    "end": "2027-01-02"
   },
   "streak": 197,
   "total_active_days_profile": 206,
@@ -32,41 +32,6 @@
     }
   },
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0,
@@ -1884,6 +1849,41 @@
     },
     {
       "date": "2026-12-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-27",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-28",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-29",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-30",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-31",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2027-01-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2027-01-02",
       "count": 0,
       "level": 0
     }
